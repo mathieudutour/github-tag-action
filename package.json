@@ -32,7 +32,7 @@
     "@semantic-release/release-notes-generator": "^9.0.1",
     "conventional-changelog-conventionalcommits": "^4.6.1",
     "semver": "^7.3.5",
-    "minimatch": "^10.2.4",
+    "minimatch": "^11.0.10",
     "conventional-changelog-angular": "^5.0.13",
     "undici": "^7.24.0"
   },
